@@ -1,9 +1,10 @@
-import 'package:basic_widget/rating.dart';
 import 'package:flutter/material.dart';
- 
+import 'dice.dart';
+
 void main() {
-  runApp(Rating());
+  runApp(const DiceApp());
 }
+
  
 class MainApp extends StatelessWidget {
   MainApp({super.key});
